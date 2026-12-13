@@ -28,39 +28,6 @@ Dono pipelines mein same operations perform karenge, taaki unka structure aur ex
 
 ---
 
-## 2. Repository Structure
-
-Pipeline code ko GitHub repository mein maintain kiya ja sakta hai.
-
-Repository mein separate directories rakhi ja sakti hain:
-
-```text
-repository/
-│
-└── Jenkins Pipeline/
-    │
-    ├── scripted pipeline/
-    │   ├── README.md
-    │   ├── Jenkinsfile-scripted
-    │   └── Jenkinsfile-scripted-without-stage
-    │
-    └── declarative pipeline/
-        ├── README.md
-        ├── Jenkinsfile-declarative
-        └── Jenkinsfile-declarative-without-stage
-```
-
-### Repository ka purpose
-
-- Har pipeline type ka separate implementation.
-- README.md mein syntax aur concepts ki documentation.
-- Jenkinsfile mein actual pipeline code.
-- Git ke through changes ka version control.
-
-**Important:** Jenkinsfile ka naam aur directory structure project ke according alag ho sakta hai. Jenkins configuration mein correct script path dena zaroori hai.
-
----
-
 ## 3. Declarative Pipeline
 
 Declarative Pipeline ek structured aur beginner-friendly approach hai.
